@@ -1,0 +1,57 @@
+# CMake 构建目录
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Visual Studio 生成的文件
+*.vcxproj
+*.vcxproj.*
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+.vs/
+
+# 编译产物
+*.exe
+*.obj
+*.o
+*.lib
+*.dll
+*.so
+*.dylib
+*.a
+*.out
+*.app
+*.ilk
+*.pdb
+*.exp
+
+# 临时文件
+*.log
+*.tlog
+*.idb
+*.recipe
+*.lastbuildstate
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 归档目录 (如果需要排除)
+.归档/
